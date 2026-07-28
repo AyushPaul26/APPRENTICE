@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Apprentice AI</string>
+    <string name="accessibility_service_description">Apprentice AI uses this service to record your screen actions (taps, swipes, text input) when teaching a new skill, and to automatically replay those actions when running a learned skill.</string>
+</resources>
